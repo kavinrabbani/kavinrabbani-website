@@ -1,0 +1,70 @@
+
+  .youtube{
+    border: none;
+    border-radius: 2px;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: rgb(255, 0, 0) ;
+    margin-right: 8px;
+    cursor: pointer;
+    transition: opacity 0.15;
+    vertical-align: top;
+  }
+
+  .youtube:hover{
+    opacity: 0.8;
+  }
+
+  .youtube:active{
+    opacity: 0.5;
+  }
+
+  .linkedin{
+    border-style: solid;
+    border-width: 1px;
+    font-weight: bold;
+    color: rgb(29, 161, 242);
+    border-color: rgb(29, 161, 242);
+    padding-left: 16px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-right: 16px;
+    margin-right: 6px;
+    background-color: white;
+    cursor: pointer;
+    transition: background-color 0.15s,
+    color: 0.15s;
+  }
+
+  .linkedin:hover {
+    background-color: rgb(29, 161, 242);
+    color: white;
+  }
+
+  .linkedin:active {
+    opacity: 0.7;
+  }
+
+  .twit{
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(29, 161, 242);
+    color: white;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+    vertical-align: top;
+    
+  }
+
+  .twit:hover{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
